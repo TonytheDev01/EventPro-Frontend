@@ -312,7 +312,7 @@ function _omHandleSubmit(e) {
     lastName:  document.getElementById('lastName').value.trim(),
     email:     document.getElementById('orgEmail').value.trim(),
     // Temp password — organizer resets via forgot-password flow
-    password:  'EventPro@' + Math.random().toString(36).slice(2, 10),
+    password:  generateTempPassword(),
   };
   if (phoneVal) payload.phone = '+234' + phoneVal;
 
