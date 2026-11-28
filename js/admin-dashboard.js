@@ -346,7 +346,7 @@ function _wireAddOrganizerModal() {
       email:     email.value.trim(),
       role:      'organizer',
       // Temp password — organizer resets via forgot-password flow
-      password:  'EventPro@' + Math.random().toString(36).slice(2, 10),
+      password:  generateTempPassword(),
     };
     if (phone && phone.value.trim()) {
       payload.phone = '+234' + phone.value.trim();
